@@ -1,14 +1,14 @@
 # План обучения веб разработке на Ruby
 
-1. [Почему именно Ruby?](Pochemu-Ruby.md)
-1. [HTML](HTML.md)
-1. [CSS](CSS.md)
-1. [GIT](Git.md) *(очень желательно, но не обязательно)*
-1. [Ruby](Ruby.md)
-1. [Ruby on Rails](ROR.md)
-1. [JavaScript](JavaScript.md) *(черновик)*
-1. [Подготовка к собеседованию](Podgotovka-k-sobesedovaniyu.md)
-1. [Рекомендации](Rekomendacii.md)
-1. [Часто задаваемые вопросы](FAQ.md)
+1. [Почему именно Ruby?](Pochemu-Ruby)
+1. [HTML](HTML)
+1. [CSS](CSS)
+1. [GIT](Git) *(очень желательно, но не обязательно)*
+1. [Ruby](Ruby)
+1. [Ruby on Rails](ROR)
+1. [JavaScript](JavaScript) *(черновик)*
+1. [Подготовка к собеседованию](Podgotovka-k-sobesedovaniyu)
+1. [Рекомендации](Rekomendacii)
+1. [Часто задаваемые вопросы](FAQ)
 
 Канал в Telegram: https://t.me/LearnRubyForPikabu
